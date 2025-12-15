@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Groceries Store</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        #search {
+            width: 70%; 
+            padding: 10px;
+            font-size: 16px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="profile-section">
+            <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" 
+                 alt="Profile" 
+                 class="profile-icon" 
+                 onclick="viewProfile()" 
+                 style="cursor: pointer; width: 80px;">
+
+            <h2>Groceries Store</h2>
+        </div>
+        <input type="text" id="search" placeholder="Search for items..." onkeyup="searchItem()">
+        
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <h2>Available Groceries</h2>
+    <div id="grocery-list" class="grid-container"></div>
+    <p id="search-message"></p>
+
+    <h2>Cart</h2>
+    <div id="cart"></div>
+    <h3>Total Price: ₹<span id="total-price">0</span></h3>
+
+    <script src="script.js"></script>
+</body>
+</html>

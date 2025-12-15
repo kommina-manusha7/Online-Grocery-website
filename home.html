@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Groceries Store - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="left">
+            <img style="width: 60%;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDw3ndkSGcp0cZoEmwvftWBXdpciDmXyvlthKOxWZMsVj2eKmVbnj5hKQ&usqp=CAE&s" alt="Profile" class="profile-icon" onclick="viewProfile()">
+            <h2>profile</h2>
+        </div>
+        <input type="text" id="search" placeholder="Search for items...">
+        
+
+        <div class="right">
+           
+            <button onclick="logout()">Logout</button>
+        </div>
+    </div>
+
+    <h2>Available Groceries</h2>
+    <div id="grocery-list" class="grid-container"></div>
+    <p id="search-message"></p>
+    
+
+    <h2>Cart</h2>
+    <div id="cart"></div>
+    <h3>Total Price: ₹<span id="total-price">0</span></h3>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!-- register.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+    <div class="container2">
+        <h2>Register</h2>
+        <input type="email" id="reg-email" placeholder="Enter your email" required>
+        <input type="text" id="reg-name" placeholder="Enter your name" required>
+        <input type="password" id="reg-password" placeholder="Enter your password" required>
+        <button type="button" onclick="register()">Register</button>
+    </div>
+
+    <script>
+        function register() {
+            const email = document.getElementById("reg-email").value;
+            const name = document.getElementById("reg-name").value;
+            const password = document.getElementById("reg-password").value;
+
+            if (!email || !name || !password) {
+                alert("Please fill in all fields.");
+                return;
+            }
+
+            localStorage.setItem("email", email);
+            localStorage.setItem("name", name);
+            localStorage.setItem("password", password);
+
+            alert("Registration successful! Please login.");
+            window.location.href = "login.html";
+        }
+    </script>
+</body>
+</html>
